@@ -1,0 +1,29 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0052D4, #4364F7, #6FB1FC);
+    height: 100vh; margin: 0; display: flex; justify-content: center; align-items: center;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px; border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    width: 400px; text-align: center;
+}
+
+h2 { color: #333; margin-bottom: 25px; border-bottom: 2px solid #4364F7; padding-bottom: 10px; }
+
+input[type="text"], input[type="password"], input[type="date"], select {
+    width: 100%; padding: 12px; margin: 10px 0;
+    border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box;
+}
+
+button, .btn {
+    width: 100%; background: #4364F7; color: white; border: none;
+    padding: 12px; border-radius: 5px; cursor: pointer; font-size: 16px;
+    transition: 0.3s; text-decoration: none; display: block; margin-top: 10px;
+}
+
+button:hover, .btn:hover { background: #0052D4; transform: translateY(-2px); }
+
+.footer-logo { font-weight: bold; color: #4364F7; margin-top: 20px; display: block; }
